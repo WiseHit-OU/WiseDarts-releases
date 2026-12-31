@@ -1,5 +1,10 @@
 {
   "version": "6.1.0",
   "pub_date": "2026-12-31T03:02:43Z",
-  "platforms": {}
+  "platforms": {
+    "linux-x86_64-deb": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVScXh3WjVlQlpkSTBhTlo4K2hwYjBkSHNkRFo2b1JkckNubmNtU1lEcTIxUFJLTXFEQ0M0SG5NZFp1TEt5NUtzVlh2S3g5anV6amtrdVFMR3BJTjZaUFU4cjcrR2ZzTXdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Njg3MDY5CWZpbGU6V2lzZURhcnRzXzYuMS4wX2FtZDY0LmRlYgpqUUF6MDRxWC9pOFNzc2RZc0dLVXFnYWo4U1NPcDZSVTZTV1ZJNFI2ZnZ5VUV1ZTlNRU43WHEyVzdpQVdsT0tjZnl1YS9ULzNjajZqeUs3QWlnVkJEdz09Cg==",
+      "url": "https://github.com/WiseHit-OU/WiseDarts-releases/releases/download/v6.1.0/WiseDarts_6.1.0_amd64.deb"
+    }
+  }
 }
